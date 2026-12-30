@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nodi Bank support</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Nodi Bank support</h1>
+      <p>English, বাংলা or Banglish</p>
+    </div>
+    <nav>
+      <button id="new-chat" type="button">New chat</button>
+      <a href="/docs" target="_blank" rel="noopener">Swagger</a>
+    </nav>
+  </header>
+
+  <main id="messages" aria-live="polite"></main>
+
+  <form id="form">
+    <input id="text" type="text" maxlength="2000" autocomplete="off" placeholder="Write a message" aria-label="Message">
+    <button id="send" type="submit">Send</button>
+  </form>
+  <footer>Test account 1234567890, OTP 482916. No real bank data.</footer>
+
+  <script src="/frontend/chat.js"></script>
+</body>
+</html>

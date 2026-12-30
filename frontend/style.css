@@ -1,0 +1,161 @@
+:root {
+  --green: #0b6b53;
+  --green-dark: #084f3e;
+  --page: #eef2f0;
+  --card: #ffffff;
+  --text: #1c2624;
+  --muted: #5c6b67;
+  --line: #d5dedb;
+  --warning: #8a4b00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  max-width: 760px;
+  height: 100dvh;
+  margin: 0 auto;
+  background: var(--page);
+  color: var(--text);
+  font: 16px/1.5 "Segoe UI", "Noto Sans Bengali", "Nirmala UI", system-ui, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #7cc4b0;
+  outline-offset: 2px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: var(--green);
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav button,
+nav a {
+  padding: 6px 12px;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav button:hover,
+nav a:hover {
+  background: var(--green-dark);
+}
+
+main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  max-width: 82%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.customer {
+  align-self: flex-end;
+  background: var(--green);
+  color: #ffffff;
+}
+
+.agent {
+  align-self: flex-start;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.error {
+  color: var(--warning);
+}
+
+.details {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.handoff {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--warning);
+  font-size: 0.88rem;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  padding: 12px 20px 6px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+#send {
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--green);
+  color: #ffffff;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+footer {
+  padding: 0 20px 12px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
